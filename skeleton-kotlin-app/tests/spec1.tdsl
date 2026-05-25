@@ -1,0 +1,26 @@
+defmodule MiModulo
+
+using Algebra.
+
+defspace Natural end
+defspace Entero < Natural end
+
+defoperator suma : Natural -> Natural -> Natural end
+defoperator esPar : Integer -> Boolean end
+defoperator inicial : String -> Char end
+
+defvar x:Natural, y:Natural, n:Integer, flag:Boolean end
+
+defrule (suma x y) -> (suma y x) end
+
+defexpression forall x in Natural . (x in Natural) end
+
+defexpression exists y in Entero . (y in Entero) atributo1 end
+
+defrelation r : Natural -> Natural end
+defrelation s : Integer -> Boolean end
+
+defequation eq : Natural -> Natural end
+defequation eq2 : String -> Char end
+
+end

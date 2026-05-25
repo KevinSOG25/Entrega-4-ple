@@ -1,0 +1,9 @@
+defmodule Test
+
+defspace Natural end
+
+defvar x:Natural end
+
+defexpression forall x in Natural . (x in Natural) end
+
+end 
